@@ -12,6 +12,7 @@
     },
     "android": {
       "package": "com.zentenocore.jobassistant",
+      "googleServicesFile": "./google-services.json",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -26,6 +27,13 @@
     },
     "plugins": [
       "expo-router",
+      [
+        "expo-notifications",
+        {
+          "color": "#0a66c2",
+          "defaultChannel": "acciones"
+        }
+      ],
       [
         "expo-splash-screen",
         {

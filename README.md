@@ -9,4 +9,4 @@ App móvil de Zenteno Job Assistant para recibir avisos de acciones de empleo (e
 
 ## Android
 
-Ejecuta `npm install` en la raíz, conecta el celular por USB con depuración activada y, desde `apps/mobile`, ejecuta `npx expo run:android`.
+Conecta el celular por USB con depuración activada y, en `apps/mobile`, ejecuta `npm install` y luego `npx expo run:android`.

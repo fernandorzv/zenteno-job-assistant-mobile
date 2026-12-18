@@ -1,5 +1,0 @@
-{
-  "name": "zenteno-job-assistant-mobile",
-  "private": true,
-  "workspaces": ["apps/*"]
-}
